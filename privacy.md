@@ -18,7 +18,7 @@ The app keeps the following on your device only:
 
 - the habits you track and the days you complete them
 - your progress in challenges, lessons, quizzes and protocols
-- items you bookmark and studies you download
+- items you bookmark
 - your reminder time
 - your date of birth and biological sex, if you choose to enter them (they are
   used to estimate a "lifestyle age" and to pick the right reference ranges)
@@ -56,12 +56,12 @@ Centenarian, or in iPhone Settings → Health → Data Access & Devices.
 Centenarian works offline. It connects to the internet only when you ask it to:
 
 - **Opening a talk, podcast, video or study** takes you to the publisher's own
-  website (for example TED or Europe PMC).
-- **Downloading a study** fetches the PDF directly from its publisher.
+  website (for example TED or PubMed Central) in your browser. The app does
+  not download or store their content.
 
-In both cases the publisher's site receives the same technical information any
+When you open one, the publisher's site receives the same technical information any
 website does, such as your IP address, and its own privacy policy applies.
-Centenarian sends none of your habit or health information with these requests.
+Centenarian sends none of your habit or health information to it.
 
 ## Sharing
 
